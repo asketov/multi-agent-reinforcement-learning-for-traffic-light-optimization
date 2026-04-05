@@ -1,0 +1,8 @@
+# MARL Traffic Light Control — Python dependencies
+# Install: pip install -r requirements.txt
+
+gymnasium>=0.29,<1.0       # RL environment API (spaces, reset, step)
+stable-baselines3>=2.1     # PPO and other algorithms
+pygame>=2.5                # 2D visualization
+numpy>=1.24                # Arrays for observations / actions
+shimmy>=1.3                # Gymnasium / SB3 compatibility shims
